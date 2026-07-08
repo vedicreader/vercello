@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "vercello"
+  site-url: "https://vedicreader.github.io/vercello"
+  description: "deploy serverless apps to vercel with blob storage and a runtime cache decorator"
+  repo-branch: main
+  repo-url: "https://github.com/vedicreader/vercello"
