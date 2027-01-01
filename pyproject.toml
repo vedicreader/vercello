@@ -25,16 +25,14 @@ dependencies = [
 Repository = "https://github.com/vedicreader/vercello"
 Documentation = "https://vedicreader.github.io/vercello/"
 
-[project.entry-points.nbdev]
-vercello = "vercello._modidx:d"
 
+[project.entry-points.fastship]
+vercello = "vercello._modidx:d"
 [tool.hatch.version]
 path = "vercello/__init__.py"
 
 [tool.hatch.build.targets.wheel]
 packages = ["vercello"]
-
-[tool.nbdev]
 
 [tool.hatch.build.targets.sdist]
 include = [
@@ -42,8 +40,19 @@ include = [
     "/README.md",
     "/pyproject.toml",
 ]
+
+[tool.fastship]
+ship-path = "nbs"
+branch = "claude/vercel-deployment-caching-ipy0zl"
+math = "dollars"
+title = "vercello"
+site-url = "https://vedicreader.github.io/vercello"
+description = "deploy serverless apps to vercel with blob storage and a runtime cache decorator"
+open-graph = true
+twitter-card = true
+toc = true
 [dependency-groups]
 dev = [
-    "nbdev>=3.0.12",
+    "fastship>=0.1.56",
     "notebook>=7.5.5",
 ]
