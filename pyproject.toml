@@ -43,6 +43,7 @@ include = [
 
 [tool.fastship]
 ship-path = "nbs"
+branch = "claude/vercel-deployment-caching-ipy0zl"
 math = "dollars"
 title = "vercello"
 site-url = "https://vedicreader.github.io/vercello"
